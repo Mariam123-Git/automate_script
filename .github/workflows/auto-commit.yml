@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout dépôt
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Modifier le fichier
         run: echo "Update $(date)" >> update_log.txt
